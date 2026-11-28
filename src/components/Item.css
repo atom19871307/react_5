@@ -1,0 +1,10 @@
+﻿﻿.numbers {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.numbers > div {
+    width: 32px;
+    height: 24px;
+}
